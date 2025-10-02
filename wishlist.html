@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist - ZimIndia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><i class="fas fa-bolt"></i> ZimIndia</h1>
+                <span class="brand-tagline">Premium Electronics</span>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="wishlist.html" class="nav-link active">
+                    <i class="fas fa-heart"></i> 
+                    Wishlist (<span id="wishlist-count">0</span>)
+                </a>
+                <a href="cart.html" class="nav-link">
+                    <i class="fas fa-shopping-cart"></i> 
+                    Cart (<span id="cart-count">0</span>)
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Wishlist Section -->
+    <section class="wishlist-section">
+        <div class="container">
+            <div class="page-header">
+                <h2 class="page-title">
+                    <i class="fas fa-heart"></i>
+                    My Wishlist
+                    <span class="title-subtitle">Save your favorite products for later</span>
+                </h2>
+                <div class="wishlist-actions">
+                    <button class="share-wishlist-btn">
+                        <i class="fas fa-share-alt"></i>
+                        Share Wishlist
+                    </button>
+                    <button class="clear-wishlist-btn" id="clear-wishlist">
+                        <i class="fas fa-trash"></i>
+                        Clear All
+                    </button>
+                </div>
+            </div>
+            
+            <div class="wishlist-content">
+                <div class="wishlist-items" id="wishlist-items">
+                    <!-- Wishlist items will be loaded here -->
+                </div>
+                
+                <div class="empty-wishlist" id="empty-wishlist" style="display: none;">
+                    <div class="empty-animation">
+                        <i class="fas fa-heart-broken empty-icon"></i>
+                        <div class="heart-particles"></div>
+                    </div>
+                    <h3>Your wishlist is empty</h3>
+                    <p>Discover amazing products and save them to your wishlist!</p>
+                    <a href="index.html" class="shop-now-btn">
+                        <i class="fas fa-shopping-bag"></i>
+                        Start Shopping
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Recommended Products -->
+            <div class="recommendations" id="recommendations">
+                <h3 class="recommendations-title">
+                    <i class="fas fa-magic"></i>
+                    You Might Also Like
+                </h3>
+                <div class="recommendations-grid" id="recommendations-grid">
+                    <!-- Recommended products will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ZimIndia</h3>
+                    <p>Your trusted electronics partner</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Team Members</h4>
+                    <ul>
+                        <li>Tanvi Patil</li>
+                        <li>Nooryen Faras</li>
+                        <li>Christian R Mutiwadirwa</li>
+                        <li>Panashe Kunaka</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>University</h4>
+                    <p>Vishwakarma University</p>
+                    <p>Data Structure Project</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ZimIndia. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
